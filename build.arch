@@ -1,0 +1,8 @@
+namespace arch
+
+import { PackageMain } from std
+
+export main: PackageMain {
+  version := 0.0.1 @ "DEV"
+  requirments := []
+}
